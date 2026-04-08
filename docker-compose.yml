@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: platzi-play
+      POSTGRES_USER: cristian
+      POSTGRES_PASSWORD: cristian-platzi
+    ports:
+      - "5433:5432"
+    volumes:
+      - data:/var/lib/postgresql
+
+volumes:
+  data:
